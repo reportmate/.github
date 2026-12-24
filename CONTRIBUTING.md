@@ -7,9 +7,10 @@ repository in the [ReportMate organization](https://github.com/reportmate).
 
 ReportMate is split-licensed:
 
-- **Server** — the API and web dashboard — is **AGPL-3.0**.
-- **Clients** (Macintosh and Windows), the **CLI**, the **Terraform modules**,
-  and **deployment tooling** are **MIT**.
+- **Server** (the API and web dashboard), the **CLI**, and the **MCP server**
+  are **AGPL-3.0**.
+- **Clients** (Macintosh and Windows), the **native apps**, the **website**, the
+  **Terraform modules**, and **deployment tooling** are **MIT**.
 
 A separate **commercial license** is available for organizations whose policies
 do not permit AGPL. Offering this commercial option is part of how the project
