@@ -117,6 +117,8 @@ The dashboard is at http://localhost:3000 in demo mode and the API at http://loc
 
 The [repository wiki index](https://github.com/reportmate/.github/blob/main/wiki/README.md) links each component's setup, development and deployment guides.
 
+The [organization wiki](https://github.com/reportmate/.github/wiki) is published from the [`wiki/`](https://github.com/reportmate/.github/tree/main/wiki) folder. Change a page there by pull request; edits made directly on the wiki are overwritten.
+
 The [shared application layer proposal](https://github.com/reportmate/.github/blob/main/architecture/shared-application-layer.md) sets out the direction for shared collection contracts, normalization, reporting semantics and access enforcement across components.
 
 ## Releases and signing
